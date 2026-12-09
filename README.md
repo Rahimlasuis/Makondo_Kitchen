@@ -20,7 +20,7 @@ Just use the demo link. Here it is
 <h1>Components</h1>
 The components I used were basically HTML, CSS and JavaScript. Although for some weird reasons I usually prefer to do all the coding in an HTML file instead of creating different JavaScript and CSS file then linking it. 
 
-The features
+<h2>Some Extras ana images</h2>
 
 You can add items to your pantry and the system automatically saves the item and also place he expiry beneath it
 <img width="749" height="757" alt="expiry" src="https://github.com/user-attachments/assets/971166d4-b10d-4c97-902a-8268165a6176" />
