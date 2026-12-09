@@ -29,7 +29,3 @@ Click on the sign up in the homepage to create account. Fill in your details the
 <img width="578" height="257" alt="account" src="https://github.com/user-attachments/assets/257e895e-8fc7-4f92-b656-9ddcc8a8a680" />
 
 
-
-
-
-More features will be added
