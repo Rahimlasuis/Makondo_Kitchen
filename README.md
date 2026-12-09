@@ -16,6 +16,7 @@ No external installation is needed is the website does not have any complex back
 
 <h2>Installing</h2>
 Just use the demo link. Here it is
+<a href="https://rahimlasuis.github.io/Makondo_Kitchen/Kitchenpage.html">https://rahimlasuis.github.io/Makondo_Kitchen/Kitchenpage.html</a>
 
 <h1>Components</h1>
 The components I used were basically HTML, CSS and JavaScript. Although for some weird reasons I usually prefer to do all the coding in an HTML file instead of creating different JavaScript and CSS file then linking it. 
