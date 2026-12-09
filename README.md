@@ -1,6 +1,8 @@
-# Makondo_Kitchen
+# Project Title
+Makondo Kitchen {A Kitchen assistant}
 
-
+<h1>Description</h1>
+A simple kitchen/chef/momma assistant
 This is a website that helps you have total control over your kitchen .
 well at least its going to be when it is fully completed and all the features are done.
 imagine you coming back from work and you are racking your brain about dinner and what you need to get before getting home. 
