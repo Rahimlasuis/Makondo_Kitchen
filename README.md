@@ -9,7 +9,13 @@ imagine you coming back from work and you are racking your brain about dinner an
 Not sure whether or not pepper is still remaining or not. 
 No idea how to prepare o bake a dish.
 well this website is here to solve all these kitchen related problems
+<h1>Getting Started</h1>
+<h4>Dependencies</h4>
+The only application you need is a modern browser. It could be chrome, Microsoft edge, safari or any other. While buiding i constantly used google chrome and Microsoft Edge for testing. So one of those two would be perfect. <br>
+No external installation is needed is the website does not have any complex back end.
 
+<h2>Installing</h2>
+Just use the demo link. Here it is
 it is built using html, css and javascript
 
 The features
