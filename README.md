@@ -37,5 +37,6 @@ You can add items to your pantry and the system automatically saves the item and
 
 Click on the sign up in the homepage to create account. Fill in your details then the system knows who you are.
 
-
+<br>
+The images to the steps above are in the image folder in this same github file.
 
