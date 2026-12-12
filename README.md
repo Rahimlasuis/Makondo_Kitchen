@@ -33,10 +33,10 @@ The components I used were basically HTML, CSS and JavaScript. Although for some
 
 You can add items to your pantry and the system automatically saves the item and also place he expiry beneath it
 
-
+![Pantry](./images/pantry.png)
 
 Click on the sign up in the homepage to create account. Fill in your details then the system knows who you are.
-
+![Sign up](./images/signup.png)
 <br>
 The images to the steps above are in the image folder in this same github file.
 
